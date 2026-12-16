@@ -10,7 +10,7 @@ window.MD_CONFIG = {
   address_en: "Nasr City, Cairo, Egypt",
   address_ar: "مدينة نصر، القاهرة، مصر",
   mapQuery: "Nasr City, Cairo",      // [PLACEHOLDER] exact street address
-  domain: "https://www.mddental.example", // [PLACEHOLDER]
+  domain: "https://abdelrahmansabrh-afk.github.io/mddental-", // change when the MD Dental domain is connected
   heroVideo: "assets/hero.mp4",      // [PLACEHOLDER] optional homepage film; the IDEX booth photo shows until then
   social: { facebook:"", instagram:"", tiktok:"", linkedin:"", youtube:"" } // [PLACEHOLDER] add page links; empty ones are hidden
 };
